@@ -36,11 +36,11 @@ namespace Characters.Player
                 return HashCode.Combine(indicator, origin);
             }
         }
-
-        [SerializeField] private bool godMode;
+        
         [SerializeField] private Transform damageIndicator;
         [SerializeField] private Canvas canvas;
         [SerializeField] private float damageIndicatorDuration = 0.5f;
+        [SerializeField] private bool takeDamage;
 
         private readonly List<DamageIndicator> _indicators = new();
         private Color _effectColor;
@@ -65,11 +65,14 @@ namespace Characters.Player
             _indicators.ForEach(i => i.indicator.rotation = AngleToTarget(i.origin));
         }
 
-        public void ToggleGodMode(bool state) => godMode = state;
-
-        public override void Damage(BodyPart[] bParts, int damage, float knockBack, CharacterBase origin, StatusEffect[] effects = null)
+        public void GodMode()
         {
-            if (!godMode) base.Damage(bParts, damage, knockBack, origin, effects);
+            takeDamage = !takeDamage;
+        }
+
+        public override void Damage(BodyPart[] bodyPart, int damage, float knockBack, CharacterBase origin, StatusEffect[] effects = null)
+        {
+            if (takeDamage) base.Damage(bodyPart, damage, knockBack, origin, effects);
 
             _healthBar.SetProgressBar(Stats.Health);
             ToggleDamageIndicator(origin.transform.position, cancellationTokenSource.Token).Forget();

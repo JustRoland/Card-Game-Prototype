@@ -38,7 +38,7 @@ MonoBehaviour:
   reloadTimeModifier: 1
   recoil: 0.5
   weakenedDamageMultiplier: 0
-  explosiveShotRadius: 1
+  explosiveShotRadius: 0
   knockback: 10
   ricochetCount: 0
   pierceCount: 0

@@ -18,6 +18,9 @@ PluginImporter:
       enabled: 0
       settings:
         DefaultValueInitialized: true
+    WebGL:
+      enabled: 1
+      settings: {}
     Win64:
       enabled: 1
       settings: {}

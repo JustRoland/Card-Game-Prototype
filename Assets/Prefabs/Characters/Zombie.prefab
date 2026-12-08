@@ -273,7 +273,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 14630b05adb27d245bc18b801713009d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Characters.CombatBase
-  debug: 0
+  debug: 1
   trackDamageDealt: 0
   autoReload: 0
   infiniteAmmo: 0
@@ -293,13 +293,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 6152184304388536287}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 696d63c18d1aaa041a3b6741d1765a20, type: 3}
+  m_Script: {fileID: 11500000, guid: b7fb70d85278d644a8690420d17a37c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Characters.Enemies.DummyController
   debug: 0
   followTarget: {fileID: 0}
   followOffset: {x: 0, y: 0, z: 0}
-  followDistance: 2
+  followDistance: 1
   currentSpeed: 0
   obstacleMask:
     serializedVersion: 2
